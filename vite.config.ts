@@ -6,5 +6,5 @@ import react from '@vitejs/plugin-react'
 // builds or a custom domain deploy.
 export default defineConfig({
   plugins: [react()],
-  base: process.env.VITE_BASE || '/cosmodrome/',
+  base: process.env.VITE_BASE || '/cosmoDrome/',
 })
