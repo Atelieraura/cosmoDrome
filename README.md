@@ -1,5 +1,8 @@
 # Cosmodrome
 
+Play: https://atelieraura.github.io/cosmoDrome/  
+Repository: https://github.com/Atelieraura/cosmoDrome
+
 A touch first endless flyer. Drift a small vessel along a causeway above the abyss, hop
 stones, break shapes, and face colossi that learn how you move. WebGL2, no game engine
 dependency, React only for the HUD.
@@ -8,7 +11,7 @@ dependency, React only for the HUD.
 
 ```bash
 npm ci
-npm run dev        # http://localhost:5173/cosmodrome/
+npm run dev        # http://localhost:5173/cosmoDrome/
 npm test           # engine tests (Node 22+)
 npm run lint
 npm run build
